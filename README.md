@@ -1,18 +1,18 @@
 # Hi, I'm Anakin Jaywalker 👋
 
-### ⚡ Electronics Engineering (Microelectronics) | 🔧 FPGA & Digital Hardware Design | 💻 Low-Latency C++20 & Verification
+### ⚡ Electronics Engineering (Microelectronics) | 🔧 Exploring FPGA & Digital Hardware | 🎮 3D & CAD Systems
 
-I am a final-year **Electronics Engineering undergraduate (Major in Microelectronics)** focused on **FPGA digital hardware design, low-latency streaming architectures, and RTL-to-silicon verification**. Alongside hardware engineering, I bring a strong foundation in **parametric CAD (AutoCAD, Autodesk Fusion)** and **3D modeling & real-time shaders (Blender, Godot)**.
+I am an **Electronics Engineering undergraduate (Major in Microelectronics)** who loves digging into how hardware works from the transistor and RTL level up. Right now, I'm exploring **FPGA digital design, low-latency streaming pipelines, and hardware verification**, alongside my background in **parametric CAD (AutoCAD, Autodesk Fusion)** and **stylized 3D modeling & game dev (Blender, Godot)**.
 
 ---
 
-## 🎯 Current Engineering Focus
+## 🌟 What I'm Exploring & Building
 
-- ⚡ **FPGA & Digital Hardware Design**: Designing synthesizable **SystemVerilog** pipelines, deterministic state machines, **AXI4-Stream** cut-through interfaces, and **Clock Domain Crossing (CDC)** synchronizers.
-- ⏱️ **Timing Closure & Synthesis**: Static Timing Analysis (STA), Worst Negative Slack (WNS) optimization, and resource-efficient P&R targeting **AMD Vivado** (UltraScale+).
-- 🧪 **Hardware Verification & C++20**: Cycle-accurate simulation and golden-model scoreboards with **Verilator**, **SystemVerilog Assertions (SVA)**, **GTKWave**, and **Python** vector generation.
-- 🔬 **Microelectronics & IC Design**: Semiconductor device fundamentals, **Cadence Virtuoso** IC physical layout, and ASIC/RTL design flows.
-- 📐 **CAD & 3D Systems**: Precision parametric modeling in **AutoCAD** and **Autodesk Fusion**, plus stylized 3D pipelines in **Blender** and **Godot**.
+- ⚡ **FPGA & Digital Hardware**: Tinkering with synthesizable **SystemVerilog**, deterministic state machines, **AXI4-Stream** cut-through pipelines, and **Clock Domain Crossing (CDC)** designs.
+- ⏱️ **Synthesis & Timing**: Experimenting with **AMD Vivado** synthesis, place-and-route, and Static Timing Analysis (STA) to see how RTL choices affect frequency and resource usage.
+- 🧪 **Simulation & Low-Latency C++20**: Building cycle-accurate **Verilator** testbenches, **SystemVerilog Assertions (SVA)**, **GTKWave** trace workflows, and **Python** packet/vector generators.
+- 🔬 **Microelectronics & IC Layout**: Studying semiconductor fundamentals and physical IC design with **Cadence Virtuoso**.
+- 📐 **CAD & 3D Modeling**: Creating precision parametric designs in **AutoCAD** and **Autodesk Fusion**, and stylized 3D assets and shaders in **Blender** and **Godot**.
 
 ---
 
@@ -48,5 +48,5 @@ I am a final-year **Electronics Engineering undergraduate (Major in Microelectro
 ---
 
 <p align="center">
-  <i>"Deterministic hardware, low-latency systems, and engineering precision."</i>
+  <i>"Blending hardware curiosity with engineering craft."</i>
 </p>
