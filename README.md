@@ -1,31 +1,32 @@
 # Hi, I'm Anakin Jaywalker 👋
 
-### ⚡ Electronics Engineering (Microelectronics) | 🔧 Exploring FPGA & Digital Hardware | 🎮 3D & CAD Systems
+### ⚡ Electronics Engineering Undergraduate | 🔧 Hardware, Software & CAD | 🎮 3D & Interactive Systems
 
-I am an **Electronics Engineering undergraduate (Major in Microelectronics)** who loves digging into how hardware works from the transistor and RTL level up. Right now, I'm exploring **FPGA digital design, low-latency streaming pipelines, and hardware verification**, alongside my background in **parametric CAD (AutoCAD, Autodesk Fusion)** and **stylized 3D modeling & game dev (Blender, Godot)**.
+I am an **Electronics Engineering undergraduate** driven by a broad curiosity about how things work. Rather than locking into a single lane, I enjoy exploring different sides of engineering—from circuits, silicon, and digital hardware to low-level software, parametric CAD, and real-time 3D graphics.
 
 ---
 
 ## 🌟 What I'm Exploring & Building
 
-- ⚡ **FPGA & Digital Hardware**: Tinkering with synthesizable **SystemVerilog**, deterministic state machines, **AXI4-Stream** cut-through pipelines, and **Clock Domain Crossing (CDC)** designs.
-- ⏱️ **Synthesis & Timing**: Experimenting with **AMD Vivado** synthesis, place-and-route, and Static Timing Analysis (STA) to see how RTL choices affect frequency and resource usage.
-- 🧪 **Simulation & Low-Latency C++20**: Building cycle-accurate **Verilator** testbenches, **SystemVerilog Assertions (SVA)**, **GTKWave** trace workflows, and **Python** packet/vector generators.
-- 🔬 **Microelectronics & IC Layout**: Studying semiconductor fundamentals and physical IC design with **Cadence Virtuoso**.
-- 📐 **CAD & 3D Modeling**: Creating precision parametric designs in **AutoCAD** and **Autodesk Fusion**, and stylized 3D assets and shaders in **Blender** and **Godot**.
+- ⚡ **Digital Hardware & FPGAs**: Experimenting with **SystemVerilog**, RTL pipelines, simulation (**Verilator**, **GTKWave**), and synthesis/timing in **AMD Vivado**.
+- 🔬 **Electronics & Microelectronics**: Exploring circuit fundamentals, semiconductor devices, and physical IC layout in **Cadence Virtuoso**.
+- 💻 **Software & Systems**: Writing **C++20** and **Python** for tooling, simulation, and understanding how low-level computer systems behave.
+- 📐 **CAD & Mechanical Design**: Parametric modeling and technical drafting in **AutoCAD** and **Autodesk Fusion**.
+- 🎮 **3D Graphics & Game Dev**: Tinkering with stylized 3D pipelines, rigging, and real-time shaders in **Blender** and **Godot**.
 
 ---
 
 ## 🛠️ Tools & Technologies
 
 <p align="left">
+  <img src="https://img.shields.io/badge/Electronics_Engineering-F7DF1E?style=for-the-badge&logoColor=black" alt="Electronics Engineering" />
   <img src="https://img.shields.io/badge/SystemVerilog-1E3A8A?style=for-the-badge&logoColor=white" alt="SystemVerilog" />
   <img src="https://img.shields.io/badge/AMD_Vivado-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="AMD Vivado" />
   <img src="https://img.shields.io/badge/Verilator-0F766E?style=for-the-badge&logoColor=white" alt="Verilator" />
+  <img src="https://img.shields.io/badge/Cadence_Virtuoso-8B0000?style=for-the-badge&logoColor=white" alt="Cadence Virtuoso" />
   <img src="https://img.shields.io/badge/C++20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/GTKWave-334155?style=for-the-badge&logoColor=white" alt="GTKWave" />
-  <img src="https://img.shields.io/badge/Cadence_Virtuoso-8B0000?style=for-the-badge&logoColor=white" alt="Cadence Virtuoso" />
   <img src="https://img.shields.io/badge/AutoCAD-E51010?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
   <img src="https://img.shields.io/badge/Fusion_360-FF6A00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Autodesk Fusion" />
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
@@ -48,5 +49,5 @@ I am an **Electronics Engineering undergraduate (Major in Microelectronics)** wh
 ---
 
 <p align="center">
-  <i>"Blending hardware curiosity with engineering craft."</i>
+  <i>"Exploring how things work — from circuits and silicon to software and 3D worlds."</i>
 </p>
