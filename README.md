@@ -8,7 +8,7 @@ I am an **Electronics Engineering undergraduate** driven by a broad curiosity ab
 
 ## 🌟 What I'm Exploring & Building
 
-- ⚡ **Digital Hardware & FPGAs**: Experimenting with **SystemVerilog**, RTL pipelines, simulation (**Verilator**, **GTKWave**), and synthesis/timing in **AMD Vivado**.
+- ⚡ **Digital Hardware & FPGAs**: Experimenting with **SystemVerilog**, RTL pipelines, simulation (**Verilator**), formal verification (**SymbiYosys**), open-source synthesis/P&R (**Yosys**, **nextpnr**), and waveform inspection (**Surfer**, **GTKWave**).
 - 🔬 **Electronics & Microelectronics**: Exploring circuit fundamentals, semiconductor devices, and physical IC layout in **Cadence Virtuoso**.
 - 💻 **Software & Systems**: Writing **C++20** and **Python** for tooling, simulation, and understanding how low-level computer systems behave.
 - 📐 **CAD & Mechanical Design**: Parametric modeling and technical drafting in **AutoCAD** and **Autodesk Fusion**.
@@ -21,7 +21,8 @@ I am an **Electronics Engineering undergraduate** driven by a broad curiosity ab
 <p align="left">
   <img src="https://img.shields.io/badge/Electronics_Engineering-F7DF1E?style=for-the-badge&logoColor=black" alt="Electronics Engineering" />
   <img src="https://img.shields.io/badge/SystemVerilog-1E3A8A?style=for-the-badge&logoColor=white" alt="SystemVerilog" />
-  <img src="https://img.shields.io/badge/AMD_Vivado-ED1C24?style=for-the-badge&logo=amd&logoColor=white" alt="AMD Vivado" />
+  <img src="https://img.shields.io/badge/Yosys-4B5563?style=for-the-badge&logoColor=white" alt="Yosys" />
+  <img src="https://img.shields.io/badge/SymbiYosys-7C3AED?style=for-the-badge&logoColor=white" alt="SymbiYosys" />
   <img src="https://img.shields.io/badge/Verilator-0F766E?style=for-the-badge&logoColor=white" alt="Verilator" />
   <img src="https://img.shields.io/badge/Cadence_Virtuoso-8B0000?style=for-the-badge&logoColor=white" alt="Cadence Virtuoso" />
   <img src="https://img.shields.io/badge/C++20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20" />
