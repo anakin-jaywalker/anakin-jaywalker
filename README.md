@@ -1,39 +1,59 @@
 # Hi, I'm Anakin Jaywalker 👋
 
-### ⚡ Electronics Engineering Undergraduate | 🔧 Hardware, Software & CAD | 🎮 3D & Interactive Systems
+### AI Research Engineering & ML Systems | C++23, GGML & Vulkan | Electronics Engineering & RTL
 
-I am an **Electronics Engineering undergraduate** driven by a broad curiosity about how things work. Rather than locking into a single lane, I enjoy exploring different sides of engineering—from circuits, silicon, and digital hardware to low-level software, parametric CAD, and real-time 3D graphics.
-
----
-
-## 🌟 What I'm Exploring & Building
-
-- ⚡ **Digital Hardware & FPGAs**: Experimenting with **SystemVerilog**, RTL pipelines, simulation (**Verilator**), formal verification (**SymbiYosys**), open-source synthesis/P&R (**Yosys**, **nextpnr**), and waveform inspection (**Surfer**, **GTKWave**).
-- 🔬 **Electronics & Microelectronics**: Exploring circuit fundamentals, semiconductor devices, and physical IC layout in **Cadence Virtuoso**.
-- 💻 **Software & Systems**: Writing **C++20** and **Python** for tooling, simulation, and understanding how low-level computer systems behave.
-- 📐 **CAD & Mechanical Design**: Parametric modeling and technical drafting in **AutoCAD** and **Autodesk Fusion**.
-- 🎮 **3D Graphics & Game Dev**: Tinkering with stylized 3D pipelines, rigging, and real-time shaders in **Blender** and **Godot**.
+I am an **Electronics Engineering undergraduate** focused on **constraint-driven AI systems** — bridging low-level hardware and systems engineering (`C++23`, `SystemVerilog`, GPU inference) with generative modeling and controllable 3D motion synthesis.
 
 ---
 
-## 🛠️ Tools & Technologies
+## 🔬 Current Research Focus
 
+- **Quantization Sensitivity in 3D Motion Diffusion:** Measuring kinematic-chain error accumulation (`F32` vs. `F16` / `Q8_0` / `Q4_K_M`) on consumer Ampere silicon.
+- **Post-Hoc Physical Constraint Recovery:** Evaluating whether lightweight kinematic solvers (`lock_planted_feet`, `ground_snap`, `two_hand_grip_lock`) recover physical plausibility lost to quantization without hurting latency.
+- **Hardware-Aware ML Systems:** Comparing `ggml-vulkan` portability against `ggml-cuda` execution on 4 GB VRAM edge GPUs, alongside RTL/silicon-level hardware design.
+
+---
+
+## 🚀 Featured Work
+
+- **Project Janus (Edge 3D Motion Diffusion & Kinematic Systems — `C++23` / `GGML` / `Vulkan` / `MCP`):**
+  Native local C++ engine for NVIDIA Kimodo (`SOMA-RP v1.1` + quantized `Llama-3-8B` text encoder) engineered to run inside a **4 GB VRAM** consumer GPU budget. Features tree-structured motion branching, post-hoc kinematic constraints (`lock_planted_feet`, `two_hand_grip_lock`, `ground_snap`, `waypoints`), resumable WinHTTP + BCrypt SHA-256 model management, and an automated `.glb` kinematic evaluation suite.
+- **[OSS CAD Suite Launcher](https://github.com/anakin-jaywalker/oss-cad-suite-launcher) (`C++20` / `Win32`):**
+  Standalone Windows C++20 GUI launcher and reusable dark-mode Win32 UI library (`fpga_ui`) for open-source FPGA/RTL flows.
+- **Digital Hardware & Low-Latency RTL (`SystemVerilog` / `Verilator` / `SymbiYosys` / `Cadence Virtuoso`):**
+  64-bit cut-through AXI4-Stream Ethernet/IPv4/UDP/ITCH 5.0 packet parser, formal RTL verification, open-source synthesis/P&R (`Yosys`, `nextpnr`), and physical IC layout.
+- **Edge Generative & Neuro-Symbolic Tooling (`Python` / `PyTorch` / `TypeScript` / `GGUF`):**
+  4 GB VRAM 2D illustration decomposition & sprite pipeline (4-bit SDXL, LaMa, ISNet, PixelOE) and an offline neuro-symbolic state-grounded RPG engine for small local LLMs.
+
+---
+
+## 🛠️ Tech Stack
+
+### AI & ML Systems
 <p align="left">
-  <img src="https://img.shields.io/badge/Electronics_Engineering-F7DF1E?style=for-the-badge&logoColor=black" alt="Electronics Engineering" />
-  <img src="https://img.shields.io/badge/SystemVerilog-1E3A8A?style=for-the-badge&logoColor=white" alt="SystemVerilog" />
-  <img src="https://img.shields.io/badge/Yosys-4B5563?style=for-the-badge&logoColor=white" alt="Yosys" />
-  <img src="https://img.shields.io/badge/SymbiYosys-7C3AED?style=for-the-badge&logoColor=white" alt="SymbiYosys" />
-  <img src="https://img.shields.io/badge/Verilator-0F766E?style=for-the-badge&logoColor=white" alt="Verilator" />
-  <img src="https://img.shields.io/badge/Cadence_Virtuoso-8B0000?style=for-the-badge&logoColor=white" alt="Cadence Virtuoso" />
-  <img src="https://img.shields.io/badge/C++20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20" />
+  <img src="https://img.shields.io/badge/C++23-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++23" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/GTKWave-334155?style=for-the-badge&logoColor=white" alt="GTKWave" />
-  <img src="https://img.shields.io/badge/AutoCAD-E51010?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD" />
-  <img src="https://img.shields.io/badge/Fusion_360-FF6A00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Autodesk Fusion" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/GGML-1F2937?style=for-the-badge&logoColor=white" alt="GGML" />
+  <img src="https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan" />
+</p>
+
+### Systems & 3D
+<p align="left">
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
   <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+### Hardware & Silicon
+<p align="left">
+  <img src="https://img.shields.io/badge/SystemVerilog-1E3A8A?style=for-the-badge&logoColor=white" alt="SystemVerilog" />
+  <img src="https://img.shields.io/badge/Verilator-0F766E?style=for-the-badge&logoColor=white" alt="Verilator" />
+  <img src="https://img.shields.io/badge/Yosys-4B5563?style=for-the-badge&logoColor=white" alt="Yosys" />
+  <img src="https://img.shields.io/badge/SymbiYosys-7C3AED?style=for-the-badge&logoColor=white" alt="SymbiYosys" />
+  <img src="https://img.shields.io/badge/Cadence_Virtuoso-8B0000?style=for-the-badge&logoColor=white" alt="Cadence Virtuoso" />
 </p>
 
 ---
@@ -50,5 +70,5 @@ I am an **Electronics Engineering undergraduate** driven by a broad curiosity ab
 ---
 
 <p align="center">
-  <i>"Exploring how things work — from circuits and silicon to software and 3D worlds."</i>
+  <i>"Building efficient AI systems — from silicon and C++ up to generative 3D worlds."</i>
 </p>
